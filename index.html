@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Project Continuum — A Practice of Returning. Remembering • Living • Becoming. A quiet exploration of the relationship between who we were, who we are, and who we are becoming." />
+  <meta name="author" content="Stan Hartke" />
+  <title>Project Continuum — A Practice of Returning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" href="images/logo-sm.png" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="logo-link" aria-label="Project Continuum Home">
+        <img src="images/logo-sm.png" alt="Project Continuum logo" class="logo-img" width="48" height="48" />
+        <span class="logo-text">Project Continuum</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#continuum">The Continuum</a></li>
+          <li><a href="#practice">The Practice</a></li>
+          <li><a href="#story">The Story</a></li>
+          <li><a href="#book">The Book</a></li>
+          <li><a href="#begin" class="nav-cta">Begin</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <ul>
+        <li><a href="#continuum">The Continuum</a></li>
+        <li><a href="#practice">The Practice</a></li>
+        <li><a href="#story">The Story</a></li>
+        <li><a href="#book">The Book</a></li>
+        <li><a href="#begin">Begin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 1. HOME / HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-orb"></div>
+        <div class="hero-horizon"></div>
+        <div class="hero-line"></div>
+      </div>
+      <div class="hero-content">
+        <img src="images/logo-web.png" alt="Project Continuum emblem" class="hero-logo" width="280" height="280" />
+        <h1 class="hero-title">
+          You have been many people.<br />
+          <em>You are still becoming.</em>
+        </h1>
+        <p class="hero-lead">
+          The past, the present, and the future do not have to compete.<br />
+          They can sit at the same table.
+        </p>
+        <div class="hero-ctas">
+          <a href="#continuum" class="btn btn-primary">Explore the Continuum</a>
+          <a href="#practice" class="btn btn-secondary">Begin the Practice</a>
+        </div>
+        <a href="#book" class="hero-book-link">Read the Book</a>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- 2. THE CONTINUUM -->
+    <section class="section continuum-section" id="continuum">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">The Framework</p>
+          <h2 class="section-title">Three versions of you.<br />One continuous life.</h2>
+          <p class="section-intro">
+            Every one of us carries the one who remembers, the one who is living, and the one who is becoming.
+            All three are real. All three matter. The work is not choosing between them —
+            it is letting them stop competing and finally become friends.
+          </p>
+        </header>
+
+        <!-- Continuum Visualization -->
+        <div class="continuum-visual" role="img" aria-label="A continuous path connecting Remembering, Living, and Becoming">
+          <div class="continuum-path">
+            <div class="continuum-node node-remembering" data-node="remembering">
+              <div class="node-orb"></div>
+              <div class="node-label">
+                <span class="node-name">Remembering</span>
+                <span class="node-sub">The person we were</span>
+              </div>
+            </div>
+            <div class="continuum-connector"></div>
+            <div class="continuum-node node-living active" data-node="living">
+              <div class="node-orb gold"></div>
+              <div class="node-label">
+                <span class="node-name">Living</span>
+                <span class="node-sub">The person we are</span>
+              </div>
+            </div>
+            <div class="continuum-connector"></div>
+            <div class="continuum-node node-becoming" data-node="becoming">
+              <div class="node-orb"></div>
+              <div class="node-label">
+                <span class="node-name">Becoming</span>
+                <span class="node-sub">The person we are moving toward</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="continuum-details">
+          <article class="continuum-card" data-for="remembering">
+            <h3>Remembering</h3>
+            <p class="card-question">What from yesterday still has something to teach us?</p>
+            <p>
+              Remembering is not living in the past. It is deciding what deserves to travel with you.
+              Some memories become foundations. Some become warnings. Some become gratitude.
+              And some have already taught you everything they came to teach — those are the ones
+              you are finally free to put down.
+            </p>
+            <p class="card-note">
+              Memories make wonderful teachers and terrible landlords.
+            </p>
+          </article>
+
+          <article class="continuum-card active" data-for="living">
+            <h3>Living</h3>
+            <p class="card-question">What is true right now?</p>
+            <p>
+              The present is the only place life actually happens. Presence is not a posture —
+              it is a relationship. It is letting your attention meet the life that is already
+              happening around you. Ordinary moments are usually the extraordinary ones in disguise.
+            </p>
+            <p class="card-note">
+              Your body was there. Part of you wasn’t.
+            </p>
+          </article>
+
+          <article class="continuum-card" data-for="becoming">
+            <h3>Becoming</h3>
+            <p class="card-question">Who are we moving toward?</p>
+            <p>
+              Becoming is not measured in the biggest moments. It is measured in the smallest ones —
+              the hard conversation you finally have, the apology you stop avoiding, choosing a walk
+              instead of another excuse. It is a direction, not a destination. A question you ask
+              every morning: who do I want to practice being today?
+            </p>
+            <p class="card-note">
+              Growth is a thousand quiet returns.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE PRACTICE -->
+    <section class="section practice-section" id="practice">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">The Daily Conversation</p>
+          <h2 class="section-title">The Practice</h2>
+          <p class="section-intro">
+            This is intentionally small. One sentence can be enough. Five to ten minutes can be enough.
+            There is no grading. There is no perfect entry. Connections do not need to be forced.
+            Depth emerges through repetition and time.
+          </p>
+        </header>
+
+        <div class="practice-prompts">
+          <div class="prompt-card">
+            <span class="prompt-label">Remembering</span>
+            <p class="prompt-text">What from the past is asking for your attention today?</p>
+            <p class="prompt-hint">A lesson. A person. Something you’re still carrying, or something you’re finally ready to set down.</p>
+          </div>
+          <div class="prompt-card">
+            <span class="prompt-label">Living</span>
+            <p class="prompt-text">What is true about today?</p>
+            <p class="prompt-hint">What are you noticing right now — in your body, your mood, your surroundings, the people around you?</p>
+          </div>
+          <div class="prompt-card">
+            <span class="prompt-label">Becoming</span>
+            <p class="prompt-text">What is one small way you’d like to show up tomorrow?</p>
+            <p class="prompt-hint">Not a grand overhaul. Just the next step.</p>
+          </div>
+        </div>
+
+        <!-- Interactive Journal Demo -->
+        <div class="journal-demo" id="journal-demo">
+          <div class="journal-header">
+            <h3>Today’s Continuum</h3>
+            <p class="privacy-note">
+              Entries stay in your browser only. Nothing is sent anywhere. Clear anytime.
+            </p>
+          </div>
+
+          <form id="continuum-form" class="continuum-form" autocomplete="off">
+            <div class="form-group">
+              <label for="remembering-input">Remembering</label>
+              <textarea id="remembering-input" name="remembering" rows="3" placeholder="What from yesterday still has something to teach you?" maxlength="800"></textarea>
+            </div>
+            <div class="form-group">
+              <label for="living-input">Living</label>
+              <textarea id="living-input" name="living" rows="3" placeholder="What is true for you right now?" maxlength="800"></textarea>
+            </div>
+            <div class="form-group">
+              <label for="becoming-input">Becoming</label>
+              <textarea id="becoming-input" name="becoming" rows="3" placeholder="What is one small way you want to show up tomorrow?" maxlength="800"></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" id="save-entry">Save Locally</button>
+              <button type="button" class="btn btn-ghost" id="export-entry">Export as Text</button>
+              <button type="button" class="btn btn-ghost" id="print-entry">Print</button>
+              <button type="button" class="btn btn-ghost" id="clear-entry">Clear</button>
+            </div>
+            <p class="save-status" id="save-status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="practice-cta">
+          <a href="#begin" class="btn btn-primary">Begin Today’s Continuum</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TIME CREATES THE DEPTH -->
+    <section class="section time-section" id="time">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">A Central Insight</p>
+          <h2 class="section-title">The page didn’t change.<br />You did.</h2>
+          <p class="section-intro">
+            The journal does not become meaningful because every individual entry is profound.
+            It becomes meaningful because time changes the relationship between the writer and the words.
+          </p>
+        </header>
+
+        <div class="time-visual">
+          <div class="time-entry-card" data-stage="today">
+            <span class="time-label">Today</span>
+            <p class="time-quote">“I’m scared.”</p>
+            <p class="time-desc">Nothing more. Just honesty.</p>
+          </div>
+          <div class="time-arrow" aria-hidden="true">→</div>
+          <div class="time-entry-card" data-stage="memory">
+            <span class="time-label">Months later</span>
+            <p class="time-quote">“I’m scared.”</p>
+            <p class="time-desc">The fear comes back for a second… then perspective arrives. You made it through.</p>
+          </div>
+          <div class="time-arrow" aria-hidden="true">→</div>
+          <div class="time-entry-card" data-stage="wisdom">
+            <span class="time-label">Years later</span>
+            <p class="time-quote">“I’m scared.”</p>
+            <p class="time-desc">The words never changed. You did.</p>
+          </div>
+        </div>
+
+        <blockquote class="time-blockquote">
+          <p>Every journal entry lives three lives. The day you write it, it’s the present. Tomorrow it’s a memory. Years later it might be wisdom. The page never changes — time does the editing.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 5. THE STORY -->
+    <section class="section story-section" id="story">
+      <div class="container narrow">
+        <header class="section-header">
+          <p class="section-eyebrow">Where This Came From</p>
+          <h2 class="section-title">Lived first.<br />Written second.</h2>
+        </header>
+
+        <div class="story-content">
+          <p class="story-lead">
+            Fourteen years ago I was standing in a grocery store checkout line, three cancer diagnoses deep into a year I never planned for, when a small sign near the register stopped me cold.
+          </p>
+          <p class="story-sign">
+            Cherish yesterday.<br />
+            Dream of tomorrow.<br />
+            Live today.
+          </p>
+          <p>
+            Seven words, nothing fancy. The kind of thing you’d walk past on an ordinary day.
+            I didn’t walk past it. I’ve spent the years since trying to understand why those words
+            found me the way they did. This book is what I’ve learned in the trying.
+          </p>
+          <p>
+            Everything in these pages was lived first and written second. The philosophy emerged
+            from uncertainty, from mortality, from learning — again and again — how to remain
+            present when the future felt too loud and the past too heavy.
+          </p>
+          <p>
+            The Continuum is not a system invented in comfort. It is a practice that grew
+            in the middle of real days that did not go according to plan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. THE BOOK -->
+    <section class="section book-section" id="book">
+      <div class="container">
+        <div class="book-layout">
+          <div class="book-cover-wrap">
+            <div class="book-cover">
+              <div class="book-cover-inner">
+                <h3 class="book-title">CONTINUUM</h3>
+                <p class="book-subtitle">A Practice of Returning</p>
+                <p class="book-tagline">Remembering • Living • Becoming</p>
+                <p class="book-author">Stan Hartke</p>
+              </div>
+            </div>
+          </div>
+          <div class="book-info">
+            <header class="section-header left">
+              <p class="section-eyebrow">The Book</p>
+              <h2 class="section-title">Continuum</h2>
+            </header>
+            <p class="book-desc">
+              A short, accessible exploration of remembering where you’ve been,
+              living where you are, and becoming who you’re moving toward.
+            </p>
+            <p>
+              This is not a book about becoming perfect. It is about returning —
+              to gratitude, to curiosity, to kindness, to yourself.
+            </p>
+            <div class="book-actions">
+              <a href="#" class="btn btn-primary" id="get-book" data-placeholder="true">Get the Book</a>
+              <a href="#practice" class="btn btn-secondary">Preview the Practice</a>
+            </div>
+            <p class="placeholder-note">Amazon link coming soon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. REFLECTION / QUOTES -->
+    <section class="section quotes-section" id="quotes">
+      <div class="container">
+        <div class="quotes-grid">
+          <blockquote class="quote-block">
+            <p>“The goal was never choosing between remembering, living, and becoming. It’s letting those three versions of you stop competing, and finally become friends.”</p>
+          </blockquote>
+          <blockquote class="quote-block">
+            <p>“The page never changes. You did.”</p>
+          </blockquote>
+          <blockquote class="quote-block">
+            <p>“Peace isn’t something you win once and keep forever. It’s something you practice — not because you’re failing, but because you’re alive.”</p>
+          </blockquote>
+          <blockquote class="quote-block">
+            <p>“Cherish yesterday. Dream of tomorrow. Live today.”</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTINUUM IN DAILY LIFE -->
+    <section class="section daily-section" id="daily">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">In Ordinary Life</p>
+          <h2 class="section-title">This is not only a journal exercise.</h2>
+          <p class="section-intro">
+            The framework quietly shapes how we meet attention, difficult days, uncertainty,
+            relationships, regret, hope, and the small choices that build a life.
+          </p>
+        </header>
+
+        <div class="daily-grid">
+          <article class="daily-card">
+            <h3>Attention</h3>
+            <p>When anxiety pulls you into yesterday’s explanations or tomorrow’s certainty, today waits — not impatiently. One slow breath is often enough to return.</p>
+          </article>
+          <article class="daily-card">
+            <h3>Difficult Days</h3>
+            <p>Drifting is part of being human. The miracle is not that we wander. It is that we can always come back. Center has not disappeared; you have simply wandered.</p>
+          </article>
+          <article class="daily-card">
+            <h3>Regret &amp; Scorekeeping</h3>
+            <p>Forgiveness has less to do with forgetting and more to do with closing the ledger — so yesterday stops collecting interest for the rest of your life.</p>
+          </article>
+          <article class="daily-card">
+            <h3>Hope</h3>
+            <p>Hope insists that today’s story isn’t finished. Treat the future as a direction rather than a destination. Direction has always been enough.</p>
+          </article>
+          <article class="daily-card">
+            <h3>Relationships</h3>
+            <p>Love does not run on emotional ledgers. A parent up for the fifth time with a newborn isn’t counting. Giving is what love does.</p>
+          </article>
+          <article class="daily-card">
+            <h3>Growth</h3>
+            <p>Change happens almost invisibly — one decision, one habit, one sunrise at a time — until someone says “you’ve changed,” and you realize they’re right.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. BEGIN -->
+    <section class="section begin-section" id="begin">
+      <div class="container narrow">
+        <header class="section-header">
+          <h2 class="section-title">You don’t have to figure out your entire life today.</h2>
+          <p class="section-intro">
+            Remember something.<br />
+            Notice something.<br />
+            Choose something.
+          </p>
+        </header>
+        <div class="begin-actions">
+          <a href="#practice" class="btn btn-primary btn-large">Begin Your Continuum</a>
+        </div>
+        <p class="begin-closing">
+          One ordinary page. One honest conversation. One quiet return.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand">
+        <img src="images/logo-sm.png" alt="" class="footer-logo" width="40" height="40" />
+        <div>
+          <strong>Project Continuum</strong>
+          <span>A Practice of Returning</span>
+        </div>
+      </div>
+      <p class="footer-tagline">Remembering • Living • Becoming</p>
+      <p class="footer-copy">&copy; <span id="year"></span> Stan Hartke. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
