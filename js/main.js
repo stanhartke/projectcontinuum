@@ -214,6 +214,90 @@
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-  /* ---------- Smooth section highlight for continuum cards on load ---------- */
+  /* ---------- Ambient audio (user-initiated only) ---------- */
+  const audio = document.getElementById("continuum-audio");
+  const practiceBtn = document.getElementById("practice-play-btn");
+  const ambientPlayer = document.getElementById("ambient-player");
+  const ambientPlay = document.getElementById("ambient-play");
+  const ambientStatus = document.getElementById("ambient-status");
+  const ambientVolume = document.getElementById("ambient-volume");
+  const ambientClose = document.getElementById("ambient-close");
+
+  if (audio) {
+    audio.volume = 0.35;
+
+    function setPlayingUI(isPlaying) {
+      if (practiceBtn) {
+        practiceBtn.setAttribute("aria-pressed", String(isPlaying));
+        const label = practiceBtn.querySelector(".btn-label");
+        if (label) label.textContent = isPlaying ? "Playing…" : "Play while you write";
+      }
+      if (ambientPlay) {
+        ambientPlay.setAttribute("aria-pressed", String(isPlaying));
+        ambientPlay.setAttribute("aria-label", isPlaying ? "Pause ambient track" : "Play ambient track");
+      }
+      if (ambientStatus) {
+        ambientStatus.textContent = isPlaying ? "Playing" : "Paused";
+      }
+      if (ambientPlayer && isPlaying) {
+        ambientPlayer.hidden = false;
+      }
+    }
+
+    function togglePlay() {
+      if (audio.paused) {
+        const playPromise = audio.play();
+        if (playPromise !== undefined) {
+          playPromise
+            .then(() => setPlayingUI(true))
+            .catch(() => {
+              // Autoplay blocked or other error — stay paused
+              setPlayingUI(false);
+            });
+        }
+      } else {
+        audio.pause();
+        setPlayingUI(false);
+      }
+    }
+
+    if (practiceBtn) {
+      practiceBtn.addEventListener("click", () => {
+        if (ambientPlayer) ambientPlayer.hidden = false;
+        togglePlay();
+      });
+    }
+
+    if (ambientPlay) {
+      ambientPlay.addEventListener("click", togglePlay);
+    }
+
+    if (ambientVolume) {
+      ambientVolume.addEventListener("input", () => {
+        audio.volume = parseFloat(ambientVolume.value);
+      });
+      audio.volume = parseFloat(ambientVolume.value);
+    }
+
+    if (ambientClose) {
+      ambientClose.addEventListener("click", () => {
+        audio.pause();
+        setPlayingUI(false);
+        if (ambientPlayer) ambientPlayer.hidden = true;
+      });
+    }
+
+    audio.addEventListener("ended", () => {
+      // loop attribute handles restart; status stays playing
+    });
+
+    audio.addEventListener("pause", () => {
+      if (audio.currentTime > 0 && !audio.ended) {
+        // only update if truly paused by user
+      }
+    });
+  }
+
+  /* ---------- Continuum cards on load ---------- */
   // Living starts active — already set in HTML
 })();

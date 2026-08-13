@@ -195,6 +195,20 @@
           </div>
         </div>
 
+        <!-- Ambient sound for the practice -->
+        <div class="sound-practice" id="sound-practice">
+          <div class="sound-practice-inner">
+            <div class="sound-practice-text">
+              <span class="sound-label">The Sound of Returning</span>
+              <p>Optional. A quiet instrumental track made for this practice. Play it while you write, or not at all.</p>
+            </div>
+            <button type="button" class="btn btn-secondary sound-toggle-btn" id="practice-play-btn" aria-pressed="false">
+              <span class="play-icon" aria-hidden="true"></span>
+              <span class="btn-label">Play while you write</span>
+            </button>
+          </div>
+        </div>
+
         <!-- Interactive Journal Demo -->
         <div class="journal-demo" id="journal-demo">
           <div class="journal-header">
@@ -424,6 +438,24 @@
       </div>
     </section>
   </main>
+
+  <!-- Ambient audio (user-initiated only) -->
+  <audio id="continuum-audio" loop preload="metadata" crossorigin="anonymous">
+    <source src="audio/continuum.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Floating minimal player -->
+  <div class="ambient-player" id="ambient-player" hidden>
+    <button type="button" class="ambient-play" id="ambient-play" aria-label="Play ambient track" aria-pressed="false">
+      <span class="ambient-icon play" aria-hidden="true"></span>
+    </button>
+    <div class="ambient-meta">
+      <span class="ambient-title">The Sound of Returning</span>
+      <span class="ambient-status" id="ambient-status">Paused</span>
+    </div>
+    <input type="range" class="ambient-volume" id="ambient-volume" min="0" max="1" step="0.05" value="0.35" aria-label="Volume" />
+    <button type="button" class="ambient-close" id="ambient-close" aria-label="Hide player">×</button>
+  </div>
 
   <!-- Footer -->
   <footer class="site-footer">

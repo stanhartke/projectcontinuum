@@ -1052,3 +1052,223 @@ button, textarea, input { font: inherit; color: inherit; }
   .hero-ctas { flex-direction: column; align-items: stretch; }
   .hero-ctas .btn { width: 100%; }
 }
+
+/* ========== SOUND / AMBIENT ========== */
+.sound-practice {
+  max-width: 640px;
+  margin: 0 auto 2.5rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.5rem;
+}
+
+.sound-practice-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.sound-practice-text {
+  flex: 1 1 220px;
+}
+
+.sound-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.4rem;
+}
+
+.sound-practice-text p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.sound-toggle-btn {
+  flex-shrink: 0;
+  gap: 0.6rem;
+  min-width: 11.5rem;
+}
+
+.sound-toggle-btn .play-icon {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 6px 0 6px 10px;
+  border-color: transparent transparent transparent currentColor;
+  transition: border-width 0.2s, border-color 0.2s;
+}
+
+.sound-toggle-btn[aria-pressed="true"] .play-icon {
+  width: 10px;
+  height: 10px;
+  border: none;
+  background: currentColor;
+  border-radius: 1px;
+  box-shadow: 4px 0 0 currentColor;
+  /* simple pause bars approximation via background + shadow */
+}
+
+.sound-toggle-btn[aria-pressed="true"] {
+  border-color: rgba(201, 162, 39, 0.45);
+  color: var(--gold-soft);
+}
+
+/* Floating ambient player */
+.ambient-player {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: rgba(14, 14, 16, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.55rem 0.75rem 0.55rem 0.55rem;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+  max-width: calc(100vw - 2rem);
+  transition: opacity 0.35s var(--ease), transform 0.35s var(--ease);
+}
+
+.ambient-player[hidden] {
+  display: none !important;
+}
+
+.ambient-play {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: var(--gold);
+  color: #0a0a0a;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.25s, transform 0.2s;
+}
+
+.ambient-play:hover {
+  background: var(--gold-soft);
+}
+
+.ambient-play:active {
+  transform: scale(0.95);
+}
+
+.ambient-icon {
+  display: block;
+}
+
+.ambient-icon.play {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 7px 0 7px 12px;
+  border-color: transparent transparent transparent #0a0a0a;
+  margin-left: 2px;
+}
+
+.ambient-play[aria-pressed="true"] .ambient-icon.play {
+  width: 12px;
+  height: 12px;
+  border: none;
+  background: transparent;
+  box-shadow: inset 3px 0 0 #0a0a0a, inset -3px 0 0 #0a0a0a;
+  margin-left: 0;
+}
+
+.ambient-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding-right: 0.25rem;
+}
+
+.ambient-title {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ambient-status {
+  font-size: 0.7rem;
+  color: var(--text-dim);
+}
+
+.ambient-volume {
+  width: 72px;
+  height: 4px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--graphite);
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+.ambient-volume::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  cursor: pointer;
+  border: none;
+}
+
+.ambient-volume::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  cursor: pointer;
+  border: none;
+}
+
+.ambient-close {
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.25rem 0.4rem;
+  transition: color 0.2s;
+}
+
+.ambient-close:hover {
+  color: var(--text);
+}
+
+@media (max-width: 480px) {
+  .ambient-player {
+    bottom: 1rem;
+    right: 1rem;
+    left: 1rem;
+    max-width: none;
+  }
+  .ambient-volume {
+    width: 56px;
+  }
+  .ambient-meta {
+    flex: 1;
+  }
+}
