@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Continuum — Stan Hartke</title>
+  <meta name="description" content="Project Continuum is a small private practice of remembering, living, and becoming. A companion to the book by Stan Hartke.">
+  <link rel="canonical" href="https://stanhartke.com/continuum.html">
+  <meta property="og:title" content="Project Continuum — Stan Hartke">
+  <meta property="og:description" content="Remembering, living, and becoming. A practice of returning, and a book.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://stanhartke.com/continuum.html">
+  <meta property="og:image" content="https://stanhartke.com/assets/images/logo-continuum.jpg">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Project Continuum: A Practice of Returning",
+    "alternateName": "Continuum",
+    "author": {
+      "@type": "Person",
+      "name": "Stan Hartke",
+      "url": "https://stanhartke.com/",
+      "jobTitle": "Director of MLS Strategic Initiatives"
+    },
+    "url": "https://a.co/d/0fWhUX4F",
+    "description": "A short book about remembering where you’ve been, living where you are, and becoming who you’re moving toward."
+  }
+  </script>
+</head>
+<body class="theme-continuum">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html">Stan Hartke <span>/ Continuum</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="transformation.html">Transformation</a></li>
+          <li><a href="continuum.html" aria-current="page">Project Continuum</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap enter">
+      <img src="assets/images/logo-continuum.jpg" width="720" height="480" alt="Project Continuum emblem">
+      <p class="eyebrow">Project Continuum</p>
+      <h1>A practice of returning.</h1>
+      <p class="lede" style="margin-inline:auto">You have been many people. You are still becoming. The past, the present, and the future do not have to compete.</p>
+    </section>
+
+    <section class="wrap section-tight">
+      <h2>Understand</h2>
+      <p class="muted kicker" style="margin-bottom:1.4rem">Three versions of you. One continuous life. All three are real. The work is letting them stop competing.</p>
+      <div class="triad">
+        <article>
+          <h3>Remembering</h3>
+          <p>The person we were. Not living in the past — deciding what deserves to travel with you. Some memories are teachers. Some are ready to be put down.</p>
+        </article>
+        <article>
+          <h3>Living</h3>
+          <p>The person we are. The present is the only place life actually happens. Presence is letting your attention meet the day that is already underway.</p>
+        </article>
+        <article>
+          <h3>Becoming</h3>
+          <p>The person we are moving toward. Not a destination. A direction measured in small returns: one conversation, one walk, one honest next step.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="practice">
+      <h2>Practice</h2>
+      <p class="muted kicker">Intentionally small. One sentence can be enough. There is no grading and no streak. This stays on your device.</p>
+
+      <div class="journal" data-journal style="margin-top:1.5rem">
+        <div class="journal-head">
+          <div>
+            <h3>Today’s Continuum</h3>
+            <p class="privacy-note" data-date></p>
+          </div>
+          <p class="privacy-note">Entries stay in your browser. Nothing is sent anywhere.</p>
+        </div>
+
+        <div class="field">
+          <label for="remembering">Remembering</label>
+          <span class="hint" id="remembering-hint">What from the past is asking for your attention today?</span>
+          <textarea id="remembering" name="remembering" rows="5" autocomplete="off" aria-describedby="remembering-hint"></textarea>
+        </div>
+        <div class="field">
+          <label for="living">Living</label>
+          <span class="hint" id="living-hint">What is true about today? What are you noticing right now?</span>
+          <textarea id="living" name="living" rows="5" autocomplete="off" aria-describedby="living-hint"></textarea>
+        </div>
+        <div class="field">
+          <label for="becoming">Becoming</label>
+          <span class="hint" id="becoming-hint">What is one small way you’d like to show up tomorrow?</span>
+          <textarea id="becoming" name="becoming" rows="5" autocomplete="off" aria-describedby="becoming-hint"></textarea>
+        </div>
+
+        <div class="journal-actions">
+          <button class="btn btn-primary" type="button" data-save>Save locally</button>
+          <button class="btn btn-ghost" type="button" data-export>Export as text</button>
+          <button class="btn btn-ghost" type="button" data-print>Print</button>
+          <button class="btn btn-ghost" type="button" data-clear>Clear</button>
+        </div>
+        <p class="status" data-status role="status" aria-live="polite"></p>
+
+        <div class="confirm" data-confirm hidden>
+          <div class="confirm-card" role="dialog" aria-modal="true" aria-labelledby="clear-title" tabindex="-1">
+            <h3 id="clear-title">Clear this entry?</h3>
+            <p>This removes what is saved in this browser. Export first if you want to keep it.</p>
+            <div class="btn-row">
+              <button class="btn btn-ghost" type="button" data-confirm-no>Keep it</button>
+              <button class="btn btn-primary" type="button" data-confirm-yes>Clear</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap-narrow section-tight prose">
+      <h2>The page didn’t change. You did.</h2>
+      <p>The journal is not meaningful because every line is profound. It becomes meaningful because time changes the relationship between the writer and the words. Today an entry is the present. Later it is a memory. Years later it might be wisdom.</p>
+    </section>
+
+    <section class="band">
+      <div class="wrap section book-block">
+        <img src="assets/images/book-cover.jpg" width="600" height="900" alt="Cover of Project Continuum by Stan Hartke: a chair on a dock facing a mountain lake at sunrise.">
+        <div>
+          <p class="eyebrow">The book</p>
+          <h2>Project Continuum</h2>
+          <p>A short book about remembering where you’ve been, living where you are, and becoming who you’re moving toward. Not a book about becoming perfect. A book about returning.</p>
+          <p class="muted">I wrote this. Here it is. If you’d like to read it, it’s on Amazon.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://a.co/d/0fWhUX4F" rel="noopener noreferrer">Amazon</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap-narrow section prose">
+      <h2>Where it came from</h2>
+      <p>During a year of cancer diagnoses, I saw a small checkout-line sign: Cherish yesterday. Dream of tomorrow. Live today. Continuum grew from the years of trying to live those words — from uncertainty, mortality, and remaining present when the future felt too loud.</p>
+      <p class="muted">The longer origin belongs in the book. This is just the doorway.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="y"></span> Stan Hartke</p>
+      <p>
+        <a href="index.html">Back to the rest of the site</a>
+        · <a href="mailto:stan@stanhartke.com">stan@stanhartke.com</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

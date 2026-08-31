@@ -1,78 +1,44 @@
-# Project Continuum — Website
+# StanHartke.com
 
-A complete, production-quality single-page website for **Project Continuum** by Stan Hartke.
+Personal site for Stan Hartke. Project Continuum lives here as a companion to the book, not a substitute for it.
 
-**A Practice of Returning**  
-Remembering • Living • Becoming
+Vanilla HTML, CSS, and a small amount of JavaScript. No build step. No accounts. Journal entries stay in the visitor’s browser.
 
-## Overview
+## Pages
 
-This site translates the philosophy of the book into a quiet, cinematic digital experience. It is built to feel unmistakably like the Continuum — not a generic wellness, coaching, or journaling product.
+- `index.html` — introduction, Continuum, transformation, ordinary life, contact
+- `about.html` — first person: today, what shaped me, faith, work
+- `transformation.html` — photographs, then the inward story
+- `continuum.html` — enter / understand / practice / book
+- `contact.html` — open door; public email not listed until confirmed
 
-### Core Framework
+## Work context on the site
 
-- **Remembering** — The person we were. Learning from yesterday without becoming trapped there.
-- **Living** — The person we are. Returning attention to the only place life can actually be lived.
-- **Becoming** — The person we are moving toward. Building tomorrow through small choices.
+Director of MLS Strategic Initiatives. About 25 years in real estate, sitting where MLS systems, technology, data, organizations, implementation, and people meet.
 
-These are not three separate identities. They exist within one continuous life. The Continuum is the conversation between them.
+## Journal
 
-## Features
+`assets/js/main.js` stores one current entry in `localStorage` under `stanhartke.continuum.entry.v1`.
 
-- Full responsive design (desktop → mobile)
-- Interactive continuum visualization (Remembering → Living → Becoming)
-- Local-only journaling practice (“Today’s Continuum”)
-  - Save to browser storage
-  - Export as plain text
-  - Print
-  - Clear
-  - No accounts, no server storage, no data collection
-- Author origin story grounded in the manuscript
-- Book section with placeholder purchase CTA
-- Carefully selected quotations from the book
-- Accessibility: semantic HTML, focus states, reduced-motion support, keyboard navigation
-- Performance-conscious: minimal JS, no heavy animation libraries
+- Autosave on input
+- Save locally
+- Export as text
+- Print
+- Clear with a focus-managed confirmation
 
-## Tech
+Nothing is posted to a server.
 
-- Vanilla HTML, CSS, JavaScript
-- Google Fonts: Cormorant Garamond (display) + Inter (body)
-- Local storage only for journal demo
-- No build step required
+## Contact
 
-## Structure
+- Email: stan@stanhartke.com
+- LinkedIn: https://www.linkedin.com/in/stan-hartke-50543541
+- Facebook: https://www.facebook.com/stan.hartke
 
-```
-project-continuum/
-├── index.html
-├── css/styles.css
-├── js/main.js
-├── images/
-│   ├── logo.png          (original)
-│   ├── logo-web.png      (optimized)
-│   └── logo-sm.png       (header/favicon size)
-└── README.md
-```
-
-## Running locally
+## Local preview
 
 ```bash
-cd project-continuum
+cd site
 python3 -m http.server 8000
-# open http://localhost:8000
 ```
 
-## Notes for future updates
-
-- Replace the “Get the Book” placeholder with the live Amazon (or other) URL.
-- Social links can be added in the footer when available.
-- The journal intentionally stays client-side. Do not add backend storage without explicit privacy design and consent.
-
-## Source of truth
-
-All philosophy, terminology, quotations, and the personal origin story are drawn from the Project Continuum manuscript (V1.03). No invented claims, testimonials, or statistics.
-
----
-
-© Stan Hartke  
-Project Continuum — A Practice of Returning
+Amazon book link: https://a.co/d/0fWhUX4F
