@@ -316,6 +316,22 @@ h3 { font-size: 1.35rem; margin: 0 0 0.45rem; }
   object-fit: cover;
   object-position: 50% 40%;
 }
+.life-photo {
+  margin: 0.4rem 0 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--paper-2);
+}
+.life-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+.pair.now img {
+  aspect-ratio: 3 / 4;
+  object-position: 50% 20%;
+}
 
 @media (max-width: 800px) {
   .glimpse-grid { grid-template-columns: 1fr 1fr; }
