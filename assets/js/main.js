@@ -192,3 +192,48 @@
     });
   }
 })();
+
+/* Continuum audio Easter egg */
+(function () {
+  const root = document.querySelector("[data-continuum-audio]");
+  if (!root) return;
+
+  const btn = root.querySelector("[data-audio-toggle]");
+  const audio = root.querySelector("[data-audio]");
+  if (!btn || !audio) return;
+
+  const iconPlay = btn.querySelector(".icon-play");
+  const iconPause = btn.querySelector(".icon-pause");
+
+  const setPlaying = (playing) => {
+    btn.classList.toggle("is-playing", playing);
+    btn.setAttribute("aria-pressed", String(playing));
+    btn.setAttribute("aria-label", playing ? "Pause" : "Play");
+    if (iconPlay) iconPlay.hidden = playing;
+    if (iconPause) iconPause.hidden = !playing;
+  };
+
+  btn.addEventListener("click", () => {
+    if (audio.paused) {
+      audio.play().then(() => setPlaying(true)).catch(() => {
+        /* autoplay policy or missing file — stay quiet */
+        setPlaying(false);
+      });
+    } else {
+      audio.pause();
+      setPlaying(false);
+    }
+  });
+
+  audio.addEventListener("ended", () => {
+    setPlaying(false);
+    audio.currentTime = 0;
+  });
+
+  audio.addEventListener("pause", () => {
+    if (audio.ended) return;
+    setPlaying(false);
+  });
+
+  audio.addEventListener("play", () => setPlaying(true));
+})();
