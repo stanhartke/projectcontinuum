@@ -515,3 +515,71 @@ input[type="text"], input[type="email"] {
 .confirm-card p { margin-top: 0; }
 .confirm-card:focus { outline: none; }
 body.dialog-open { overflow: hidden; }
+
+/* Continuum audio Easter egg — intentionally quiet */
+.continuum-audio {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.audio-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease), transform 0.25s var(--ease);
+  padding: 0;
+}
+
+.audio-play:hover {
+  color: var(--bronze);
+  border-color: var(--bronze);
+  background: color-mix(in srgb, var(--bronze) 8%, transparent);
+  transform: translateY(-1px);
+}
+
+.audio-play:focus-visible {
+  outline: var(--focus);
+  outline-offset: 3px;
+}
+
+.audio-play[aria-pressed="true"],
+.audio-play.is-playing {
+  color: var(--bronze);
+  border-color: var(--bronze-soft);
+}
+
+.audio-play .icon-pause[hidden],
+.audio-play .icon-play[hidden] {
+  display: none;
+}
+
+.theme-continuum .audio-play {
+  color: var(--faint);
+  border-color: rgba(201, 162, 39, 0.28);
+}
+
+.theme-continuum .audio-play:hover,
+.theme-continuum .audio-play.is-playing {
+  color: var(--bronze);
+  border-color: var(--bronze);
+  background: color-mix(in srgb, var(--bronze) 10%, transparent);
+}
+
+@media (max-width: 640px) {
+  .continuum-audio {
+    margin-top: 2.25rem;
+  }
+  .audio-play {
+    width: 2.35rem;
+    height: 2.35rem;
+  }
+}
